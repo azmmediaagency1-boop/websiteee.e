@@ -1,0 +1,151 @@
+// بيانات الصور: مسارات ملفات مجلد assets
+const IM={
+ "almasri": "assets/l_almasri.webp",
+ "phaedra": "assets/l_phaedra.webp",
+ "blk": "assets/l_blk.webp",
+ "lj": "assets/l_lj.webp",
+ "fw": "assets/l_fw.webp",
+ "qj": "assets/l_qj.webp",
+ "ot": "assets/l_ot.webp",
+ "em": "assets/l_em.webp",
+ "ku": "assets/l_ku.webp",
+ "sh": "assets/l_sh.webp",
+ "ex": "assets/l_ex.webp",
+ "lq": "assets/l_lq.webp",
+ "al": "assets/l_al.webp",
+ "sb": "assets/l_sb.webp",
+ "eman": "assets/l_eman.webp",
+ "pc": "assets/l_pc.webp",
+ "global": "assets/logo-global.webp",
+ "costa": "assets/logo-costa.webp",
+ "amin": "assets/logo-amin.webp"
+};
+const G={
+ "emp": [
+  "assets/emp0.webp",
+  "assets/emp1.webp",
+  "assets/emp2.webp",
+  "assets/emp3.webp",
+  "assets/emp4.webp",
+  "assets/emp5.webp",
+  "assets/emp6.webp",
+  "assets/emp7.webp",
+  "assets/emp8.webp"
+ ],
+ "sh": [
+  "assets/sh0.webp",
+  "assets/sh1.webp",
+  "assets/sh2.webp",
+  "assets/sh3.webp",
+  "assets/sh4.webp"
+ ],
+ "shm": [
+  "assets/shm0.webp",
+  "assets/shm1.webp",
+  "assets/shm2.webp",
+  "assets/shm3.webp",
+  "assets/shm4.webp",
+  "assets/shm5.webp",
+  "assets/shm6.webp",
+  "assets/shm7.webp",
+  "assets/shm8.webp",
+  "assets/shm9.webp",
+  "assets/shm10.webp",
+  "assets/shm11.webp",
+  "assets/shm12.webp",
+  "assets/shm13.webp",
+  "assets/shm14.webp",
+  "assets/shm15.webp",
+  "assets/shm16.webp",
+  "assets/shm17.webp"
+ ],
+ "al": [
+  "assets/al0.webp",
+  "assets/al1.webp",
+  "assets/al2.webp",
+  "assets/al3.webp",
+  "assets/al4.webp",
+  "assets/al5.webp"
+ ],
+ "lq": [
+  "assets/lq0.webp",
+  "assets/lq1.webp",
+  "assets/lq2.webp",
+  "assets/lq3.webp",
+  "assets/lq4.webp",
+  "assets/lq5.webp",
+  "assets/lq6.webp",
+  "assets/lq7.webp",
+  "assets/lq8.webp",
+  "assets/lq9.webp"
+ ],
+ "lj": [
+  "assets/lj0.webp",
+  "assets/lj1.webp",
+  "assets/lj2.webp",
+  "assets/lj3.webp",
+  "assets/lj4.webp",
+  "assets/lj5.webp",
+  "assets/lj6.webp",
+  "assets/lj7.webp"
+ ],
+ "fw": [
+  "assets/fw1.webp",
+  "assets/fw5.webp",
+  "assets/fw6.webp",
+  "assets/fw8.webp",
+  "assets/fw11.webp",
+  "assets/fw12.webp",
+  "assets/fw14.webp",
+  "assets/fw15.webp",
+  "assets/fw16.webp",
+  "assets/fw17.webp",
+  "assets/fw18.webp",
+  "assets/fw19.webp"
+ ],
+ "lid": [
+  "assets/lid1.webp",
+  "assets/lid4.webp",
+  "assets/lid12.webp",
+  "assets/lid13.webp",
+  "assets/lid14.webp",
+  "assets/lid19.webp",
+  "assets/lid20.webp",
+  "assets/lid21.webp",
+  "assets/lid24.webp",
+  "assets/lid27.webp",
+  "assets/lid28.webp",
+  "assets/lid29.webp",
+  "assets/lid35.webp"
+ ],
+ "shp": [
+  "assets/shp1.webp"
+ ],
+ "pid": [
+  "assets/m6.webp",
+  "assets/m10.webp",
+  "assets/m11.webp",
+  "assets/m12.webp",
+  "assets/m13.webp",
+  "assets/m14.webp",
+  "assets/m15.webp",
+  "assets/m16.webp",
+  "assets/m17.webp",
+  "assets/m18.webp",
+  "assets/m19.webp"
+ ],
+ "pw": [
+  "assets/w7.webp",
+  "assets/w8.webp",
+  "assets/w9.webp",
+  "assets/w10.webp",
+  "assets/w11.webp",
+  "assets/w12.webp",
+  "assets/w13.webp",
+  "assets/w15.webp",
+  "assets/w16.webp",
+  "assets/w17.webp",
+  "assets/w18.webp",
+  "assets/w19.webp"
+ ]
+};
